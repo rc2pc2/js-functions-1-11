@@ -40,3 +40,28 @@ function capitalizzaFrase(frase){
 
 console.log("io domani VORREI aNDARE al mare con il mio windsurf, ma il vento e off-shore e mi ritroverei in sardEGna");
 console.log(capitalizzaFrase("io domani VORREI aNDARE al mare con il mio windsurf, ma il vento e off-shore e mi ritroverei in sardEGna"));
+
+
+console.clear();
+// @ Arrow functions
+
+// function () { return true } 
+const generaRandom2 = () => Math.floor(Math.random() * 10) + 1;
+
+const generaRandom = (numeroMassimo) => {
+    return Math.floor(Math.random() * numeroMassimo) + 1;
+}
+
+const somma = (addendo, addizionando) => {
+    return addendo + addizionando;
+}
+
+const sommaMini = (addendo, addizionando) => addendo + addizionando;
+
+const isEven = (number) => number % 2 === 0; 
+
+console.log(generaRandom2());
+console.log(generaRandom(100));
+
+// # callback function => funzione che viene data in pasto ad un'altra
+// $ con lo scopo di essere invocata dalla stessa
